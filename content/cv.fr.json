@@ -38,7 +38,8 @@
             "Expérimentations sur l’e-mail quotidien de recommandations.",
             "Refonte du formulaire de paiement.",
             "Campagnes de réduction sur l’abonnement annuel : bannières et e-mails.",
-            "Expérimentation de paywall pour les auteurs en 2024, comme tech lead et seule développeuse."
+            "Expérimentation de paywall pour les auteurs en 2024, comme tech lead et seule développeuse.",
+            "Analyse de données dans Snowflake et Hex pour valider les choix de fonctionnalités et suivre leur impact."
           ]
         },
         {
@@ -138,7 +139,7 @@
     },
     {
       "label": "Backend et data",
-      "value": "Node.js, GraphQL, SQL, notions de Go"
+      "value": "Node.js, GraphQL, SQL, notions de Go, analyse de données (Snowflake, Hex)"
     },
     {
       "label": "Qualité",

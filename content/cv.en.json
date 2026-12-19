@@ -38,7 +38,8 @@
             "Experiments on the daily recommendation email.",
             "Revamped payment form.",
             "Annual discount campaigns: banners and emails.",
-            "Author paywall experiment in 2024, as tech lead and sole engineer."
+            "Author paywall experiment in 2024, as tech lead and sole engineer.",
+            "Data analysis in Snowflake and Hex to validate feature decisions and monitor their impact."
           ]
         },
         {
@@ -138,7 +139,7 @@
     },
     {
       "label": "Backend and data",
-      "value": "Node.js, GraphQL, SQL, some Go"
+      "value": "Node.js, GraphQL, SQL, some Go, data analysis (Snowflake, Hex)"
     },
     {
       "label": "Quality",
