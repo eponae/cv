@@ -146,11 +146,11 @@
     },
     {
       "label": "Méthodes",
-      "value": "Agile (Scrum), revue de code, déploiement progressif"
+      "value": "Agile (Scrum), revue de code, déploiement progressif (Statsig)"
     },
     {
       "label": "Outils",
-      "value": "Claude Code, Cursor, Graphite, GitHub, Statsig"
+      "value": "Claude Code, Cursor, Graphite, GitHub"
     },
     {
       "label": "Langues",

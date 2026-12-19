@@ -146,11 +146,11 @@
     },
     {
       "label": "Practices",
-      "value": "Agile (Scrum), code review, staged rollouts"
+      "value": "Agile (Scrum), code review, staged rollouts (Statsig)"
     },
     {
       "label": "Tools",
-      "value": "Claude Code, Cursor, Graphite, GitHub, Statsig"
+      "value": "Claude Code, Cursor, Graphite, GitHub"
     },
     {
       "label": "Languages",
