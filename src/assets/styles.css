@@ -83,36 +83,33 @@ footer p { display: flex; flex-wrap: wrap; gap: 8px 32px; margin-top: 32px; font
 footer p a { padding: 10px 0; }
 
 @media (prefers-reduced-motion: reduce) { summary svg { transition: none; } }
+.online { display: none; }
+
+/* Print and PDF: one A4 page with the summaries only; the site has the details. */
 @page { size: A4; margin: 14mm 16mm; }
 @media print {
   :root, [data-theme] { color-scheme: light; }
-  body { font-size: 9.5pt; line-height: 1.45; }
-  nav, summary svg { display: none; }
+  body { font-size: 10pt; line-height: 1.45; }
+  nav, details { display: none; }
   .page { display: flex; flex-direction: column; max-width: none; padding: 0; }
   main { order: 2; }
   header { padding: 0 0 8pt; }
-  h1 { font-size: 30pt; }
-  h2 { font-size: 17pt; }
-  h3 { font-size: 10.5pt; }
+  h1 { font-size: 32pt; }
+  h2 { font-size: 16pt; }
   .headline { margin-top: 10pt; font-size: 13pt; }
   .about { max-width: none; margin-top: 6pt; }
-  .jobs { gap: 12pt; }
-  h2, .summary { break-after: avoid; }
-  .summary { break-inside: avoid; }
-  .skills { break-inside: avoid; }
-  .job, .skills dl div { grid-template-columns: 120pt minmax(0, 1fr); gap: 4pt 20pt; }
-  .meta { padding-top: 4pt; font-size: 8.5pt; }
-  .summary { max-width: none; margin: 4pt 0 6pt; }
-  summary { padding: 4pt 0 1pt; }
-  .gist { font-size: 9pt; }
-  details ul { max-width: none; gap: 0; padding: 0 0 4pt 14pt; font-size: 9.5pt; }
-  .skills { padding-top: 14pt; }
+  footer { order: 1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4pt 20pt; padding: 0 0 20pt; }
+  .email { font-size: 11pt; letter-spacing: 0; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  footer p { gap: 4pt 20pt; margin: 0; font-size: 10pt; }
+  footer p a { padding: 0; }
+  .online { display: inline; }
+  .jobs { gap: 14pt; }
+  .job, .skills dl div { grid-template-columns: 120pt minmax(0, 1fr); gap: 2pt 20pt; }
+  .meta { padding-top: 3pt; font-size: 9pt; }
+  .summary { max-width: none; margin: 3pt 0 0; }
+  .job, .skills { break-inside: avoid; }
+  .skills { padding-top: 20pt; }
   .skills dl { margin-top: 6pt; }
   .skills dl div { padding: 3pt 0; }
-  dd { font-size: 9.5pt; }
-  footer { order: 1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4pt 20pt; padding: 0 0 18pt; }
-  .email { font-size: 11pt; letter-spacing: 0; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-  footer p { gap: 4pt 20pt; margin: 0; font-size: 9.5pt; }
-  footer p a { padding: 0; }
-  details, .skills dl div { break-inside: avoid; }
+  dd { font-size: 10pt; }
 }

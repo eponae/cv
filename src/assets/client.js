@@ -22,12 +22,4 @@
     });
     system.addEventListener('change', label);
   });
-
-  // When printing, every sub-section is expanded.
-  let closed = [];
-  addEventListener('beforeprint', () => {
-    closed = [...document.querySelectorAll('details:not([open])')];
-    closed.forEach((d) => { d.open = true; });
-  });
-  addEventListener('afterprint', () => closed.forEach((d) => { d.open = false; }));
 })();

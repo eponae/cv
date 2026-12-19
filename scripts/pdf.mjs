@@ -7,7 +7,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
-import { LANGS, files, html, load } from '../src/site.mjs';
+import { LANGS, files } from '../src/site.mjs';
 
 const CANDIDATES = [
   process.env.CHROME_PATH,
@@ -24,10 +24,7 @@ if (!chrome) {
 }
 
 const TYPES = { html: 'text/html; charset=utf-8', css: 'text/css', js: 'text/javascript', svg: 'image/svg+xml', woff2: 'font/woff2' };
-const { site, cv } = load();
 const pages = files();
-pages.set('index.html', html(cv.fr, site, { print: true }));
-pages.set('en/index.html', html(cv.en, site, { print: true }));
 
 const server = createServer((req, res) => {
   let path = req.url.split(/[?#]/)[0].slice(1);

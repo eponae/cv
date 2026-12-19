@@ -19,8 +19,8 @@ export function load() {
   };
 }
 
-const topic = (t, print) => `
-          <details${t.open || print ? ' open' : ''}>
+const topic = (t) => `
+          <details${t.open ? ' open' : ''}>
             <summary>
               <span><h3>${escape(t.title)}</h3><span class="gist">${escape(t.summary)}</span></span>
               <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg>
@@ -28,17 +28,16 @@ const topic = (t, print) => `
             <ul>${t.points.map((p) => `<li>${escape(p)}</li>`).join('')}</ul>
           </details>`;
 
-const job = (j, print) => `
+const job = (j) => `
       <section class="job">
         <p class="meta">${[j.dates, j.role, j.place].filter(Boolean).map(escape).join('<br>')}</p>
         <div>
           <h2>${escape(j.name)}</h2>
-          <p class="summary">${rich(j.summary)}</p>${j.topics.map((t) => topic(t, print)).join('')}
+          <p class="summary">${rich(j.summary)}</p>${j.topics.map(topic).join('')}
         </div>
       </section>`;
 
-// With print, every sub-section is rendered open, for the PDF.
-export function html(cv, site, { print = false } = {}) {
+export function html(cv, site) {
   const base = cv.lang === 'fr' ? './' : '../';
   const other = cv.lang === 'fr' ? 'en' : 'fr';
   const otherHref = cv.lang === 'fr' ? 'en/' : '../';
@@ -80,7 +79,7 @@ export function html(cv, site, { print = false } = {}) {
       <p class="about">${escape(cv.about)}</p>
     </header>
     <main>
-      <div id="experience" class="jobs">${cv.experience.map((j) => job(j, print)).join('')}
+      <div id="experience" class="jobs">${cv.experience.map(job).join('')}
       </div>
       <section id="skills" class="skills">
         <h2>${escape(ui.skills)}</h2>
@@ -91,7 +90,7 @@ export function html(cv, site, { print = false } = {}) {
     </main>
     <footer id="contact">
       <a class="email" href="mailto:${escape(site.email)}">${escape(site.email)}</a>
-      <p>${site.links.map((l) => `<a href="${escape(l.url)}">${escape(l.label)}</a>`).join('')}</p>
+      <p>${url ? `<a class="online" href="${escape(url)}/${cv.lang === 'en' ? 'en/' : ''}">${escape(url.replace(/^https?:\/\//, ''))}</a>` : ''}${site.links.map((l) => `<a href="${escape(l.url)}">${escape(l.label)}</a>`).join('')}</p>
     </footer>
   </div>
 </body>

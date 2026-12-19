@@ -20,7 +20,7 @@ In a summary, `**text**` highlights the passage.
 
 ## PDF
 
-`npm run pdf` prints `pdf/alice-rimassa-cv-fr.pdf` and `pdf/alice-rimassa-cv-en.pdf` from the same content, with a locally installed Chrome or Chromium (set `CHROME_PATH` if it is elsewhere). The PDFs are committed: regenerate them whenever the content or the styles change.
+`npm run pdf` prints a one-page summary, `pdf/alice-rimassa-cv-fr.pdf` and `pdf/alice-rimassa-cv-en.pdf`, from the same content: summaries and skills only, without the sub-sections. Once `url` is set in `content/site.json`, the PDF links to the online version for the details. It needs a locally installed Chrome or Chromium (set `CHROME_PATH` if it is elsewhere). The PDFs are committed: regenerate them whenever the content or the styles change.
 
 ## Running the CV with one command
 
