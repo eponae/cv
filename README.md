@@ -2,6 +2,8 @@
 
 A bilingual (French and English) static site, with light and dark modes and no dependencies.
 
+**Live: [cv-alice-rimassa.cv-alice-rimassa.workers.dev](https://cv-alice-rimassa.cv-alice-rimassa.workers.dev)** ([English](https://cv-alice-rimassa.cv-alice-rimassa.workers.dev/en/)) · PDF: [français](pdf/alice-rimassa-cv-fr.pdf), [English](pdf/alice-rimassa-cv-en.pdf)
+
 ## Getting started
 
 ```sh
@@ -62,13 +64,11 @@ npx wrangler rollback          # go back to the previous deployment
 npx wrangler whoami            # which Cloudflare account is signed in
 ```
 
-### Going public
+### Letting search engines index the site
 
-In `content/site.json`, set `draft` to `false`, then run `npm run pdf`, commit, push and `npm run deploy`. To share the one-command version (`npx github:eponae/cv`), make the repository public: `gh repo edit eponae/cv --visibility public --accept-visibility-change-consequences`.
+The site is still a draft: it asks search engines not to index it. To change that, set `draft` to `false` in `content/site.json`, then run `npm run pdf`, commit, push and `npm run deploy`.
 
 ## Running the CV with one command
-
-Once the repository is public:
 
 ```sh
 npx github:eponae/cv          # French
@@ -90,9 +90,9 @@ npx github:eponae/cv --text   # Markdown, for an agent or a terminal
 
 | Piece | Choice | Why |
 | --- | --- | --- |
-| Source | Private GitHub repository `eponae/cv` | Private until the text is final and cleared with Medium |
+| Source | Public GitHub repository [`eponae/cv`](https://github.com/eponae/cv) | Open, so anyone can read the code or run the CV with `npx github:eponae/cv` |
 | CI | GitHub Actions (`.github/workflows/ci.yml`) | Runs `npm test` and `npm run build` on every push and pull request |
-| Hosting | Cloudflare Workers, static assets only (`wrangler.jsonc`) | Free, HTTPS included, requests to static files are not billed, and works with a private repository (GitHub Pages' free plan needs a public one) |
+| Hosting | Cloudflare Workers, static assets only (`wrangler.jsonc`) | Free, HTTPS included, requests to static files are not billed, and no build step on the host: the site is built locally |
 | Address | `https://cv-alice-rimassa.cv-alice-rimassa.workers.dev` | Free Cloudflare subdomain: no domain to pay for or manage |
 
 To deploy by hand, after `npx wrangler login` (`npm run deploy` does both steps):
@@ -104,10 +104,7 @@ npx wrangler deploy
 
 The `dist/` folder also works with any other static file host. Deployment is manual for now; it can move to GitHub Actions with a Cloudflare API token stored as a repository secret.
 
-Before going public, in `content/site.json`:
-
-- set `url` to the final address (it drives the canonical links and the link in the PDF), then run `npm run pdf`
-- set `draft` to `false`, otherwise search engines ignore the site
+`url` in `content/site.json` drives the canonical links and the link in the PDF: if the address changes, update it and run `npm run pdf`.
 
 ## Font
 
