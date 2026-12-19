@@ -1,6 +1,6 @@
 {
   "url": "https://cv-alice-rimassa.cv-alice-rimassa.workers.dev",
-  "draft": true,
+  "draft": false,
   "email": "alice@eponae.fr",
   "links": [
     { "label": "LinkedIn", "url": "https://www.linkedin.com/in/arimassa" },

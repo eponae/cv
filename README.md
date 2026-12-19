@@ -64,9 +64,9 @@ npx wrangler rollback          # go back to the previous deployment
 npx wrangler whoami            # which Cloudflare account is signed in
 ```
 
-### Letting search engines index the site
+### Search engines
 
-The site is still a draft: it asks search engines not to index it. To change that, set `draft` to `false` in `content/site.json`, then run `npm run pdf`, commit, push and `npm run deploy`.
+The site is open to search engines. To hide it again, set `draft` to `true` in `content/site.json`: every page then gets a `noindex` tag. Run `npm run pdf`, commit, push and `npm run deploy`.
 
 ## Running the CV with one command
 
