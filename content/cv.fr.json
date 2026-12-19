@@ -10,10 +10,10 @@
       "role": "Senior Software Engineer",
       "dates": "2021 à 2027",
       "place": "Paris, en télétravail",
-      "summary": "J’ai travaillé sur des systèmes utilisés par les lecteurs, les auteurs et les abonnés. **J’ai été tech lead sur certains projets**, dont le bouton « suivre et s’abonner » (Follow to subscribe) et le volet web du consentement RGPD et CCPA.",
+      "summary": "J’ai travaillé sur des systèmes utilisés par les lecteurs, les auteurs et les abonnés. **J’ai été tech lead sur certains projets**, dont le bouton « suivre et s’abonner » et le volet web du consentement RGPD et CCPA.",
       "topics": [
         {
-          "title": "Bouton « suivre et s’abonner » (Follow to subscribe), 2025",
+          "title": "Bouton « suivre et s’abonner », 2025",
           "summary": "Pilotage du projet et de l’ingénierie web",
           "points": [
             "Un seul composant remplace les anciens boutons « suivre » et « s’abonner » sur le web.",
