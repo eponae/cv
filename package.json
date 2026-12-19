@@ -20,7 +20,8 @@
     "dev": "node bin/cv.mjs",
     "build": "node scripts/build.mjs",
     "test": "node --test",
-    "pdf": "node scripts/pdf.mjs"
+    "pdf": "node scripts/pdf.mjs",
+    "deploy": "npm run build && npx --yes wrangler deploy"
   },
   "license": "UNLICENSED"
 }

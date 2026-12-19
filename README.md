@@ -9,9 +9,10 @@ npm run dev      # opens the CV locally
 npm test         # checks both languages and the command
 npm run build    # writes the site to dist/
 npm run pdf      # prints the CV to pdf/, in both languages
+npm run deploy   # builds and publishes the site to Cloudflare Workers
 ```
 
-Node.js 20 or later is all you need: there is nothing to install.
+Node.js 20 or later is all you need: there is nothing to install. The PDF also needs Chrome, and the deployment a Cloudflare login.
 
 ## Editing the content
 
@@ -21,6 +22,49 @@ In a summary, `**text**` highlights the passage.
 ## PDF
 
 `npm run pdf` prints a one-page summary, `pdf/alice-rimassa-cv-fr.pdf` and `pdf/alice-rimassa-cv-en.pdf`, from the same content: summaries and skills only, without the sub-sections. Once `url` is set in `content/site.json`, the PDF links to the online version for the details. It needs a locally installed Chrome or Chromium (set `CHROME_PATH` if it is elsewhere). The PDFs are committed: regenerate them whenever the content or the styles change.
+
+## Maintaining the CV
+
+### One-time setup on a new machine
+
+- Node.js 20 or later, Git, and Google Chrome (or Chromium) for the PDF
+- [GitHub CLI](https://cli.github.com) signed in: `gh auth login`
+- Cloudflare signed in: `npx wrangler login`
+
+```sh
+gh repo clone eponae/cv
+cd cv
+npm test
+```
+
+### Updating the CV
+
+```sh
+git pull                       # start from the latest version
+# edit content/cv.fr.json and content/cv.en.json, always both
+npm test                       # both languages must have the same structure
+npm run dev                    # check the French page in the browser
+node bin/cv.mjs --en           # check the English page
+npm run pdf                    # regenerate both PDFs
+git add -A
+git commit -m "Update the CV"  # in English
+git push                       # CI runs the tests and the build
+npm run deploy                 # build and publish the site
+```
+
+Open `pdf/alice-rimassa-cv-fr.pdf` and `pdf/alice-rimassa-cv-en.pdf` before committing: the PDF must stay on one page. If a longer text pushes it to two, shorten the summaries or the skills.
+
+### Managing the deployment
+
+```sh
+npx wrangler deployments list  # past deployments of the site
+npx wrangler rollback          # go back to the previous deployment
+npx wrangler whoami            # which Cloudflare account is signed in
+```
+
+### Going public
+
+In `content/site.json`, set `draft` to `false`, then run `npm run pdf`, commit, push and `npm run deploy`. To share the one-command version (`npx github:eponae/cv`), make the repository public: `gh repo edit eponae/cv --visibility public --accept-visibility-change-consequences`.
 
 ## Running the CV with one command
 
@@ -51,7 +95,7 @@ npx github:eponae/cv --text   # Markdown, for an agent or a terminal
 | Hosting | Cloudflare Workers, static assets only (`wrangler.jsonc`) | Free, HTTPS included, requests to static files are not billed, and works with a private repository (GitHub Pages' free plan needs a public one) |
 | Address | `https://cv-alice-rimassa.cv-alice-rimassa.workers.dev` | Free Cloudflare subdomain: no domain to pay for or manage |
 
-To deploy by hand, after `npx wrangler login`:
+To deploy by hand, after `npx wrangler login` (`npm run deploy` does both steps):
 
 ```sh
 npm run build
@@ -68,3 +112,7 @@ Before going public, in `content/site.json`:
 ## Font
 
 Literata, under the SIL Open Font License 1.1 (`src/assets/OFL.txt`).
+
+## Made with Claude Code
+
+This project was made with [Claude Code](https://claude.com/claude-code), Anthropic's AI coding agent. The design mockups, the code, the tests, the PDF and the deployment were produced in conversation with Claude, from Alice's own content and choices. `AGENTS.md` holds the instructions for agents working on the repository.
