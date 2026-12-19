@@ -3,22 +3,22 @@
   "title": "Alice Rimassa, ingénieure logiciel web et frontend",
   "name": "Alice Rimassa",
   "headline": "Ingénieure logiciel web et frontend, avec plus de dix ans d’expérience.",
-  "about": "Je mène des projets produit de bout en bout : cadrage, développement, déploiement progressif, puis nettoyage de l’ancien code. Je travaille de près avec le produit, le design, la data et le juridique, et j’interviens aussi sur le backend, les e-mails et les tests.",
+  "about": "Je mène des projets produit de bout en bout : cadrage, développement, déploiement progressif, puis refactoring du code legacy. Je travaille de près avec le produit, le design, la data et le juridique. Selon les besoins, j’interviens sur toute la stack, du backend à la data.",
   "experience": [
     {
       "name": "Medium",
       "role": "Senior Software Engineer",
       "dates": "2021 à 2027",
       "place": "Paris, en télétravail",
-      "summary": "J’ai travaillé sur des systèmes utilisés par les lecteurs, les auteurs et les abonnés. **J’ai piloté deux projets transverses** : un bouton « suivre » avec abonnement par e-mail, puis le volet web du consentement RGPD et CCPA.",
+      "summary": "J’ai travaillé sur des systèmes utilisés par les lecteurs, les auteurs et les abonnés. **J’ai été tech lead sur certains projets**, dont le bouton « suivre et s’abonner » (Follow to subscribe) et le volet web du consentement RGPD et CCPA.",
       "topics": [
         {
-          "title": "Bouton « suivre », 2025",
+          "title": "Bouton « suivre et s’abonner » (Follow to subscribe), 2025",
           "summary": "Pilotage du projet et de l’ingénierie web",
           "points": [
             "Un seul composant remplace les anciens boutons « suivre » et « s’abonner » sur le web.",
             "Déploiement progressif par expérimentations, en coordination avec iOS et Android.",
-            "Nettoyage de l’ancien code après le lancement."
+            "Après le lancement, refactoring complexe du code legacy pour retirer les anciens boutons."
           ],
           "open": true
         },
@@ -53,8 +53,8 @@
           "title": "E-mails, backend et tests",
           "summary": "Au-delà du frontend",
           "points": [
-            "Migration des liens de désabonnement vers un nouveau service backend, menée presque seule, avec l’équipe support.",
-            "Contribution à la migration des pages de réglages et aux tests end-to-end."
+            "Migration des liens de désabonnement vers un nouveau service backend, menée en autonomie avec l’aide de l’équipe plateforme et de l’équipe support.",
+            "Contribution à la migration des pages de paramètres utilisateurs et à la mise en place des tests end-to-end."
           ]
         }
       ]
@@ -98,13 +98,13 @@
       "role": "Consultante web",
       "dates": "2015 à 2018",
       "place": "Paris",
-      "summary": "Arrivée en stage, j’ai ensuite enchaîné **cinq missions chez de grands clients**, de l’assurance à l’énergie, principalement en frontend.",
+      "summary": "Arrivée en stage, j’ai ensuite enchaîné **5 missions chez divers clients**, de l’assurance à l’énergie. Sur chacune, j’ai participé à l’élaboration du produit, puis développé l’interface utilisateur.",
       "topics": [
         {
-          "title": "Les cinq missions",
+          "title": "Les 5 missions",
           "summary": "Allianz, Texa, EDF R&D, Artel et Ocea",
           "points": [
-            "Allianz, 10 mois : calcul et configuration du prix d’offres d’assurance, en équipe internationale.",
+            "Allianz, 10 mois : calcul et configuration du prix d’offres d’assurance selon différents critères, en équipe internationale.",
             "Texa, 6 mois : gestion des sinistres pour les assurances.",
             "EDF R&D, 3 mois : rapports graphiques sur les données des centrales nucléaires.",
             "Artel, 3 mois : données de flottes de voitures connectées.",
@@ -134,7 +134,7 @@
   "skills": [
     {
       "label": "Frontend",
-      "value": "React, TypeScript, JavaScript, CSS Modules"
+      "value": "React, TypeScript, JavaScript, CSS"
     },
     {
       "label": "Backend et data",
@@ -142,11 +142,15 @@
     },
     {
       "label": "Qualité",
-      "value": "Playwright, tests end-to-end, expérimentations A/B"
+      "value": "Playwright, tests automatisés, A/B testing"
     },
     {
-      "label": "Méthode",
-      "value": "Développement assisté par IA, Claude Code"
+      "label": "Méthodes",
+      "value": "Agile (Scrum), revue de code, déploiement progressif"
+    },
+    {
+      "label": "Outils",
+      "value": "Claude Code, Cursor, Graphite, GitHub"
     },
     {
       "label": "Langues",

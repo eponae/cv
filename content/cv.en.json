@@ -3,22 +3,22 @@
   "title": "Alice Rimassa, web and frontend software engineer",
   "name": "Alice Rimassa",
   "headline": "Web and frontend software engineer with over ten years of experience.",
-  "about": "I take product projects from end to end: scoping, building, staged rollout, then cleaning up the old code. I work closely with Product, Design, Data and Legal, and I also contribute to backend, email systems and testing.",
+  "about": "I take product projects from end to end: scoping, building, staged rollout, then refactoring the legacy code. I work closely with Product, Design, Data and Legal. When needed, I work across the whole stack, from backend to data.",
   "experience": [
     {
       "name": "Medium",
       "role": "Senior Software Engineer",
       "dates": "2021 to 2027",
       "place": "Paris, remote",
-      "summary": "I worked on systems used by readers, writers and members. **I led two cross-team projects**: a follow button with email subscription, then the web side of GDPR and CCPA consent.",
+      "summary": "I worked on systems used by readers, writers and members. **I was tech lead on several projects**, including the Follow to subscribe button and the web side of GDPR and CCPA consent.",
       "topics": [
         {
-          "title": "Follow button, 2025",
+          "title": "Follow to subscribe button, 2025",
           "summary": "Led the project and the web engineering",
           "points": [
             "One component replaces the legacy follow and subscribe buttons across the web app.",
             "Rolled out gradually through experiments, in step with iOS and Android.",
-            "Cleaned up the old code after launch."
+            "After launch, a complex refactoring of the legacy code to remove the old buttons."
           ],
           "open": true
         },
@@ -53,8 +53,8 @@
           "title": "Email, backend and testing",
           "summary": "Beyond the frontend",
           "points": [
-            "Migrated unsubscribe links to a new backend service, almost single-handedly, with the Support team.",
-            "Contributed to the settings pages migration and to end-to-end testing."
+            "Migrated unsubscribe links to a new backend service, independently, with help from the Platform and Support teams.",
+            "Contributed to the user settings pages migration and to setting up end-to-end tests."
           ]
         }
       ]
@@ -98,13 +98,13 @@
       "role": "Web consultant",
       "dates": "2015 to 2018",
       "place": "Paris",
-      "summary": "I joined as an intern, then took on **five assignments for large clients**, from insurance to energy, mostly in frontend.",
+      "summary": "I joined as an intern, then took on **5 assignments for various clients**, from insurance to energy. On each, I helped shape the product, then built its user interface.",
       "topics": [
         {
-          "title": "The five assignments",
+          "title": "The 5 assignments",
           "summary": "Allianz, Texa, EDF R&D, Artel and Ocea",
           "points": [
-            "Allianz, 10 months: pricing and configuration of insurance offers, in an international team.",
+            "Allianz, 10 months: pricing and configuration of insurance offers based on various criteria, in an international team.",
             "Texa, 6 months: claims management for insurers.",
             "EDF R&D, 3 months: graphical reports on nuclear plant data.",
             "Artel, 3 months: data from connected car fleets.",
@@ -134,7 +134,7 @@
   "skills": [
     {
       "label": "Frontend",
-      "value": "React, TypeScript, JavaScript, CSS Modules"
+      "value": "React, TypeScript, JavaScript, CSS"
     },
     {
       "label": "Backend and data",
@@ -142,11 +142,15 @@
     },
     {
       "label": "Quality",
-      "value": "Playwright, end-to-end tests, A/B experiments"
+      "value": "Playwright, automated testing, A/B testing"
     },
     {
-      "label": "Practice",
-      "value": "AI-assisted development, Claude Code"
+      "label": "Practices",
+      "value": "Agile (Scrum), code review, staged rollouts"
+    },
+    {
+      "label": "Tools",
+      "value": "Claude Code, Cursor, Graphite, GitHub"
     },
     {
       "label": "Languages",
