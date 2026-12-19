@@ -4,13 +4,23 @@
   "description": "Alice Rimassa's CV: static site, local command and agent-readable version.",
   "private": true,
   "type": "module",
-  "bin": { "cv-alice-rimassa": "bin/cv.mjs" },
-  "files": ["bin", "content", "src", "AGENTS.md"],
-  "engines": { "node": ">=20" },
+  "bin": {
+    "cv-alice-rimassa": "bin/cv.mjs"
+  },
+  "files": [
+    "bin",
+    "content",
+    "src",
+    "AGENTS.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "node bin/cv.mjs",
     "build": "node scripts/build.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "pdf": "node scripts/pdf.mjs"
   },
   "license": "UNLICENSED"
 }

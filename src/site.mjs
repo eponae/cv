@@ -19,8 +19,8 @@ export function load() {
   };
 }
 
-const topic = (t) => `
-          <details${t.open ? ' open' : ''}>
+const topic = (t, print) => `
+          <details${t.open || print ? ' open' : ''}>
             <summary>
               <span><h3>${escape(t.title)}</h3><span class="gist">${escape(t.summary)}</span></span>
               <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg>
@@ -28,16 +28,17 @@ const topic = (t) => `
             <ul>${t.points.map((p) => `<li>${escape(p)}</li>`).join('')}</ul>
           </details>`;
 
-const job = (j) => `
+const job = (j, print) => `
       <section class="job">
         <p class="meta">${[j.dates, j.role, j.place].filter(Boolean).map(escape).join('<br>')}</p>
         <div>
           <h2>${escape(j.name)}</h2>
-          <p class="summary">${rich(j.summary)}</p>${j.topics.map(topic).join('')}
+          <p class="summary">${rich(j.summary)}</p>${j.topics.map((t) => topic(t, print)).join('')}
         </div>
       </section>`;
 
-export function html(cv, site) {
+// With print, every sub-section is rendered open, for the PDF.
+export function html(cv, site, { print = false } = {}) {
   const base = cv.lang === 'fr' ? './' : '../';
   const other = cv.lang === 'fr' ? 'en' : 'fr';
   const otherHref = cv.lang === 'fr' ? 'en/' : '../';
@@ -79,7 +80,7 @@ export function html(cv, site) {
       <p class="about">${escape(cv.about)}</p>
     </header>
     <main>
-      <div id="experience" class="jobs">${cv.experience.map(job).join('')}
+      <div id="experience" class="jobs">${cv.experience.map((j) => job(j, print)).join('')}
       </div>
       <section id="skills" class="skills">
         <h2>${escape(ui.skills)}</h2>

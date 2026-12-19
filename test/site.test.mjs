@@ -3,7 +3,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import { once } from 'node:events';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { escape, files, load } from '../src/site.mjs';
+import { escape, files, html, load } from '../src/site.mjs';
 
 const bin = fileURLToPath(new URL('../bin/cv.mjs', import.meta.url));
 const { site, cv } = load();
@@ -51,4 +51,9 @@ test('the local server responds', async () => {
   } finally {
     child.kill();
   }
+});
+
+test('the print version opens every sub-section', () => {
+  const page = html(cv.en, site, { print: true });
+  assert.equal(page.match(/<details>/g), null);
 });

@@ -8,6 +8,7 @@ A bilingual (French and English) static site, with light and dark modes and no d
 npm run dev      # opens the CV locally
 npm test         # checks both languages and the command
 npm run build    # writes the site to dist/
+npm run pdf      # prints the CV to pdf/, in both languages
 ```
 
 Node.js 20 or later is all you need: there is nothing to install.
@@ -16,6 +17,10 @@ Node.js 20 or later is all you need: there is nothing to install.
 
 The CV lives in `content/cv.fr.json` and `content/cv.en.json`; links and the email address are in `content/site.json`.
 In a summary, `**text**` highlights the passage.
+
+## PDF
+
+`npm run pdf` prints `pdf/alice-rimassa-cv-fr.pdf` and `pdf/alice-rimassa-cv-en.pdf` from the same content, with a locally installed Chrome or Chromium (set `CHROME_PATH` if it is elsewhere). The PDFs are committed: regenerate them whenever the content or the styles change.
 
 ## Running the CV with one command
 
