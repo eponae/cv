@@ -19,7 +19,7 @@ Node.js 20 or later is all you need: there is nothing to install. The PDF also n
 ## Editing the content
 
 The CV lives in `content/cv.fr.json` and `content/cv.en.json`; links and the email address are in `content/site.json`.
-In a summary, `**text**` highlights the passage.
+In a summary, `**text**` highlights the passage. An experience can have a `url`: its domain shows as a small link under the dates and the role.
 
 ## PDF
 

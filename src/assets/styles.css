@@ -54,6 +54,8 @@ h3 { font-weight: 500; font-size: 21px; line-height: 1.35; letter-spacing: -.01e
 .jobs { display: grid; gap: clamp(64px, 7vw, 88px); }
 .job { display: grid; gap: 16px 56px; }
 .meta { padding-top: 12px; color: var(--soft); font-size: 16px; line-height: 1.5; }
+.meta a { color: inherit; text-decoration-color: var(--line); }
+.meta a:hover { color: var(--link); }
 .summary { max-width: 660px; margin: 16px 0 24px; }
 mark { padding: 2px 0; background: var(--mint); color: inherit; }
 

@@ -10,6 +10,9 @@ export const escape = (text) =>
   String(text).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
 // **text** becomes a highlighted passage.
+// medium.com rather than https://medium.com/.
+const host = (url) => new URL(url).hostname.replace(/^www\./, '');
+
 const rich = (text) => escape(text).replace(/\*\*(.+?)\*\*/g, '<mark>$1</mark>');
 
 export function load() {
@@ -30,7 +33,7 @@ const topic = (t) => `
 
 const job = (j) => `
       <section class="job">
-        <p class="meta">${[j.dates, j.role, j.place].filter(Boolean).map(escape).join('<br>')}</p>
+        <p class="meta">${[j.dates, j.role, j.place].filter(Boolean).map(escape).join('<br>')}${j.url ? `<br><a href="${escape(j.url)}">${escape(host(j.url))}</a>` : ''}</p>
         <div>
           <h2>${escape(j.name)}</h2>
           <p class="summary">${rich(j.summary)}</p>${j.topics.map(topic).join('')}
@@ -102,7 +105,7 @@ export function html(cv, site) {
 export function markdown(cv, site) {
   const jobs = cv.experience.map((j) => [
     `### ${j.name}`,
-    [j.role, j.dates, j.place].filter(Boolean).join(', '),
+    [j.role, j.dates, j.place, j.url && host(j.url)].filter(Boolean).join(', '),
     j.summary,
     ...j.topics.map((t) => `**${t.title}** (${t.summary})\n\n${t.points.map((p) => `- ${p}`).join('\n')}`),
   ].join('\n\n'));

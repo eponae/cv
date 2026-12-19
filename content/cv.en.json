@@ -10,6 +10,7 @@
       "role": "Senior Software Engineer",
       "dates": "2021 to 2027",
       "place": "Paris, remote",
+      "url": "https://medium.com",
       "summary": "At this US company, as part of **an international team working across time zones**, I worked on systems used by readers, writers and members. I was tech lead on a few projects, including the Follow to subscribe button and the web side of GDPR and CCPA consent.",
       "topics": [
         {
@@ -65,6 +66,7 @@
       "role": "Frontend developer and squad lead",
       "dates": "2018 to 2021",
       "place": "Paris",
+      "url": "https://www.doctrine.fr",
       "summary": "I built **the interface of a legal information platform**. For a year and a half, alongside coding, I led an agile team of 3 to 7 people.",
       "topics": [
         {

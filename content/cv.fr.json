@@ -10,6 +10,7 @@
       "role": "Senior Software Engineer",
       "dates": "2021 à 2027",
       "place": "Paris, en télétravail",
+      "url": "https://medium.com",
       "summary": "Dans cette entreprise américaine, au sein d’**une équipe internationale répartie sur plusieurs fuseaux horaires**, j’ai travaillé sur des systèmes utilisés par les lecteurs, les auteurs et les abonnés. J’ai été tech lead sur certains projets, dont le bouton « suivre et s’abonner » et le volet web du consentement RGPD et CCPA.",
       "topics": [
         {
@@ -65,6 +66,7 @@
       "role": "Développeuse frontend et squad lead",
       "dates": "2018 à 2021",
       "place": "Paris",
+      "url": "https://www.doctrine.fr",
       "summary": "J’ai construit **l’interface d’une plateforme d’information juridique**. Pendant un an et demi, en parallèle du code, j’ai dirigé une équipe agile de 3 à 7 personnes.",
       "topics": [
         {
