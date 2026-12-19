@@ -1,0 +1,165 @@
+{
+  "lang": "fr",
+  "title": "Alice Rimassa, ingénieure logiciel web et frontend",
+  "name": "Alice Rimassa",
+  "headline": "Ingénieure logiciel web et frontend, avec plus de dix ans d’expérience.",
+  "about": "Je mène des projets produit de bout en bout : cadrage, développement, déploiement progressif, puis nettoyage de l’ancien code. Je travaille de près avec le produit, le design, la data et le juridique, et j’interviens aussi sur le backend, les e-mails et les tests.",
+  "experience": [
+    {
+      "name": "Medium",
+      "role": "Senior Software Engineer",
+      "dates": "2021 à 2027",
+      "place": "Paris, en télétravail",
+      "summary": "J’ai travaillé sur des systèmes utilisés par les lecteurs, les auteurs et les abonnés. **J’ai piloté deux projets transverses** : un bouton « suivre » avec abonnement par e-mail, puis le volet web du consentement RGPD et CCPA.",
+      "topics": [
+        {
+          "title": "Bouton « suivre », 2025",
+          "summary": "Pilotage du projet et de l’ingénierie web",
+          "points": [
+            "Un seul composant remplace les anciens boutons « suivre » et « s’abonner » sur le web.",
+            "Déploiement progressif par expérimentations, en coordination avec iOS et Android.",
+            "Nettoyage de l’ancien code après le lancement."
+          ],
+          "open": true
+        },
+        {
+          "title": "Consentement RGPD et CCPA, 2026",
+          "summary": "Pilotage du volet web, avec le juridique, le design et le mobile",
+          "points": [
+            "Blocage des traceurs tiers selon le choix de chaque visiteur.",
+            "Paramétrage de l’outil prestataire et prise en charge des domaines personnalisés.",
+            "Tests Playwright et déploiement progressif."
+          ]
+        },
+        {
+          "title": "Croissance et abonnements",
+          "summary": "Newsletters, paiement, paywalls et campagnes",
+          "points": [
+            "Expérimentations sur l’e-mail quotidien de recommandations.",
+            "Refonte du formulaire de paiement.",
+            "Campagnes de réduction sur l’abonnement annuel : bannières et e-mails.",
+            "Expérimentation de paywall pour les auteurs en 2024, comme tech lead et seule développeuse."
+          ]
+        },
+        {
+          "title": "Outils pour les auteurs",
+          "summary": "Statistiques, listes et publications",
+          "points": [
+            "Frontend des pages de statistiques, hors programme partenaire, et choix de la bibliothèque de graphiques.",
+            "Contribution aux listes et à la refonte des publications."
+          ]
+        },
+        {
+          "title": "E-mails, backend et tests",
+          "summary": "Au-delà du frontend",
+          "points": [
+            "Migration des liens de désabonnement vers un nouveau service backend, menée presque seule, avec l’équipe support.",
+            "Contribution à la migration des pages de réglages et aux tests end-to-end."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Doctrine",
+      "role": "Développeuse frontend et squad lead",
+      "dates": "2018 à 2021",
+      "place": "Paris",
+      "summary": "J’ai construit l’interface d’une plateforme d’information juridique. Pendant un an et demi, en parallèle du code, **j’ai dirigé une équipe agile de 3 à 7 personnes**.",
+      "topics": [
+        {
+          "title": "Interface et design system",
+          "summary": "Recommandations et analyseur de documents",
+          "points": [
+            "Interface du système de recommandations et de l’analyseur de documents.",
+            "Participation au design system et coordination entre développeurs et designers."
+          ]
+        },
+        {
+          "title": "Squad lead, 2018 à 2019",
+          "summary": "Équipe de 3 à 7 personnes",
+          "points": [
+            "Suivi de la livraison des projets et animation des rituels.",
+            "Coordination entre les développeurs, le produit et le management."
+          ]
+        },
+        {
+          "title": "Migrations techniques",
+          "summary": "React, CSS Modules et TypeScript",
+          "points": [
+            "D’Angular vers React.",
+            "De Sass BEM vers CSS Modules.",
+            "De Flow vers TypeScript."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zenika",
+      "role": "Consultante web",
+      "dates": "2015 à 2018",
+      "place": "Paris",
+      "summary": "Arrivée en stage, j’ai ensuite enchaîné **cinq missions chez de grands clients**, de l’assurance à l’énergie, principalement en frontend.",
+      "topics": [
+        {
+          "title": "Les cinq missions",
+          "summary": "Allianz, Texa, EDF R&D, Artel et Ocea",
+          "points": [
+            "Allianz, 10 mois : calcul et configuration du prix d’offres d’assurance, en équipe internationale.",
+            "Texa, 6 mois : gestion des sinistres pour les assurances.",
+            "EDF R&D, 3 mois : rapports graphiques sur les données des centrales nucléaires.",
+            "Artel, 3 mois : données de flottes de voitures connectées.",
+            "Ocea Smart Building, 3 mois : gestion de patrimoine immobilier."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ESIEA",
+      "role": "Diplôme d’ingénieur en informatique",
+      "dates": "2010 à 2015",
+      "place": "",
+      "summary": "Formation d’ingénieure en informatique, avec deux stages en entreprise avant le diplôme.",
+      "topics": [
+        {
+          "title": "Les stages",
+          "summary": "Médiamétrie et Nagra Media",
+          "points": [
+            "Médiamétrie, 2014 : logiciel de mesure d’audience en temps réel, en C++.",
+            "Nagra Media, 2013, au pays de Galles : tests utilisateurs et tests unitaires en JavaScript pour la télévision."
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Frontend",
+      "value": "React, TypeScript, JavaScript, CSS Modules"
+    },
+    {
+      "label": "Backend et data",
+      "value": "Node.js, GraphQL, SQL, notions de Go"
+    },
+    {
+      "label": "Qualité",
+      "value": "Playwright, tests end-to-end, expérimentations A/B"
+    },
+    {
+      "label": "Méthode",
+      "value": "Développement assisté par IA, Claude Code"
+    },
+    {
+      "label": "Langues",
+      "value": "Français, anglais professionnel"
+    }
+  ],
+  "ui": {
+    "nav": "Principale",
+    "experience": "Parcours",
+    "skills": "Compétences",
+    "contact": "Contact",
+    "dark": "Mode sombre",
+    "light": "Mode clair",
+    "otherLanguage": "English"
+  }
+}

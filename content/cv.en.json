@@ -1,0 +1,165 @@
+{
+  "lang": "en",
+  "title": "Alice Rimassa, web and frontend software engineer",
+  "name": "Alice Rimassa",
+  "headline": "Web and frontend software engineer with over ten years of experience.",
+  "about": "I take product projects from end to end: scoping, building, staged rollout, then cleaning up the old code. I work closely with Product, Design, Data and Legal, and I also contribute to backend, email systems and testing.",
+  "experience": [
+    {
+      "name": "Medium",
+      "role": "Senior Software Engineer",
+      "dates": "2021 to 2027",
+      "place": "Paris, remote",
+      "summary": "I worked on systems used by readers, writers and members. **I led two cross-team projects**: a follow button with email subscription, then the web side of GDPR and CCPA consent.",
+      "topics": [
+        {
+          "title": "Follow button, 2025",
+          "summary": "Led the project and the web engineering",
+          "points": [
+            "One component replaces the legacy follow and subscribe buttons across the web app.",
+            "Rolled out gradually through experiments, in step with iOS and Android.",
+            "Cleaned up the old code after launch."
+          ],
+          "open": true
+        },
+        {
+          "title": "GDPR and CCPA consent, 2026",
+          "summary": "Led the web side, with Legal, Design and mobile",
+          "points": [
+            "Third-party trackers blocked according to each visitor’s choice.",
+            "Vendor tool configuration and custom domain support.",
+            "Playwright tests and a staged rollout."
+          ]
+        },
+        {
+          "title": "Growth and subscriptions",
+          "summary": "Newsletters, payments, paywalls and campaigns",
+          "points": [
+            "Experiments on the daily recommendation email.",
+            "Revamped payment form.",
+            "Annual discount campaigns: banners and emails.",
+            "Author paywall experiment in 2024, as tech lead and sole engineer."
+          ]
+        },
+        {
+          "title": "Writer tools",
+          "summary": "Stats, Lists and Publications",
+          "points": [
+            "Frontend of the writer stats pages, except the partner program, and choice of the charting library.",
+            "Contributed to Lists and the redesign of Publications."
+          ]
+        },
+        {
+          "title": "Email, backend and testing",
+          "summary": "Beyond the frontend",
+          "points": [
+            "Migrated unsubscribe links to a new backend service, almost single-handedly, with the Support team.",
+            "Contributed to the settings pages migration and to end-to-end testing."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Doctrine",
+      "role": "Frontend developer and squad lead",
+      "dates": "2018 to 2021",
+      "place": "Paris",
+      "summary": "I built the interface of a legal information platform. For a year and a half, alongside coding, **I led an agile team of 3 to 7 people**.",
+      "topics": [
+        {
+          "title": "Interface and design system",
+          "summary": "Recommendations and document analyzer",
+          "points": [
+            "Interface of the recommendation system and the document analyzer.",
+            "Contributed to the design system and to coordination between developers and designers."
+          ]
+        },
+        {
+          "title": "Squad lead, 2018 to 2019",
+          "summary": "Team of 3 to 7 people",
+          "points": [
+            "Facilitated project delivery and team rituals.",
+            "Coordinated developers, product and management."
+          ]
+        },
+        {
+          "title": "Technical migrations",
+          "summary": "React, CSS Modules and TypeScript",
+          "points": [
+            "From Angular to React.",
+            "From Sass BEM to CSS Modules.",
+            "From Flow to TypeScript."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zenika",
+      "role": "Web consultant",
+      "dates": "2015 to 2018",
+      "place": "Paris",
+      "summary": "I joined as an intern, then took on **five assignments for large clients**, from insurance to energy, mostly in frontend.",
+      "topics": [
+        {
+          "title": "The five assignments",
+          "summary": "Allianz, Texa, EDF R&D, Artel and Ocea",
+          "points": [
+            "Allianz, 10 months: pricing and configuration of insurance offers, in an international team.",
+            "Texa, 6 months: claims management for insurers.",
+            "EDF R&D, 3 months: graphical reports on nuclear plant data.",
+            "Artel, 3 months: data from connected car fleets.",
+            "Ocea Smart Building, 3 months: real estate asset management."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ESIEA",
+      "role": "Engineering degree in computer science",
+      "dates": "2010 to 2015",
+      "place": "",
+      "summary": "Computer engineering degree, with two company internships before graduation.",
+      "topics": [
+        {
+          "title": "The internships",
+          "summary": "Médiamétrie and Nagra Media",
+          "points": [
+            "Médiamétrie, 2014: real-time audience measurement software, in C++.",
+            "Nagra Media, 2013, in Wales: user and unit tests in JavaScript for TV interfaces."
+          ]
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "label": "Frontend",
+      "value": "React, TypeScript, JavaScript, CSS Modules"
+    },
+    {
+      "label": "Backend and data",
+      "value": "Node.js, GraphQL, SQL, some Go"
+    },
+    {
+      "label": "Quality",
+      "value": "Playwright, end-to-end tests, A/B experiments"
+    },
+    {
+      "label": "Practice",
+      "value": "AI-assisted development, Claude Code"
+    },
+    {
+      "label": "Languages",
+      "value": "French, professional English"
+    }
+  ],
+  "ui": {
+    "nav": "Main",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact",
+    "dark": "Dark mode",
+    "light": "Light mode",
+    "otherLanguage": "Français"
+  }
+}

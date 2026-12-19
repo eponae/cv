@@ -1,0 +1,16 @@
+{
+  "name": "cv-alice-rimassa",
+  "version": "0.1.0",
+  "description": "CV d'Alice Rimassa : site statique, commande locale et version lisible par un agent.",
+  "private": true,
+  "type": "module",
+  "bin": { "cv-alice-rimassa": "bin/cv.mjs" },
+  "files": ["bin", "content", "src", "AGENTS.md"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node bin/cv.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "license": "UNLICENSED"
+}
