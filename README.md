@@ -2,7 +2,7 @@
 
 A bilingual (French and English) static site, with light and dark modes and no dependencies.
 
-**Live: [cv-alice-rimassa.cv-alice-rimassa.workers.dev](https://cv-alice-rimassa.cv-alice-rimassa.workers.dev)** ([English](https://cv-alice-rimassa.cv-alice-rimassa.workers.dev/en/)) · PDF: [français](pdf/alice-rimassa-cv-fr.pdf), [English](pdf/alice-rimassa-cv-en.pdf)
+**Live: [cv-alice-rimassa.cv-alice-rimassa.workers.dev](https://cv-alice-rimassa.cv-alice-rimassa.workers.dev)** · PDF: [français](pdf/alice-rimassa-cv-fr.pdf), [English](pdf/alice-rimassa-cv-en.pdf)
 
 ## Getting started
 
