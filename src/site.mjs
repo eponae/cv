@@ -90,8 +90,9 @@ export function html(cv, site) {
     </main>
     <footer id="contact">
       <a class="email" href="mailto:${escape(site.email)}">${escape(site.email)}</a>
-      <p>${url ? `<a class="online" href="${escape(url)}/${cv.lang === 'en' ? 'en/' : ''}">${escape(url.replace(/^https?:\/\//, ''))}</a>` : ''}${site.links.map((l) => `<a href="${escape(l.url)}">${escape(l.label)}</a>`).join('')}</p>
-    </footer>
+      <p>${site.links.map((l) => `<a href="${escape(l.url)}">${escape(l.label)}</a>`).join('')}</p>
+    </footer>${url ? `
+    <p class="online">${escape(ui.online)} <a href="${escape(url)}/${cv.lang === 'en' ? 'en/' : ''}">${escape(url.replace(/^https?:\/\//, ''))}</a></p>` : ''}
   </div>
 </body>
 </html>

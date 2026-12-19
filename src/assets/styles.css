@@ -102,7 +102,7 @@ footer p a { padding: 10px 0; }
   .email { font-size: 11pt; letter-spacing: 0; text-decoration-thickness: 1px; text-underline-offset: 3px; }
   footer p { gap: 4pt 20pt; margin: 0; font-size: 10pt; }
   footer p a { padding: 0; }
-  .online { display: inline; }
+  .online { display: block; order: 3; margin-top: 20pt; padding-top: 8pt; border-top: 1px solid var(--line); }
   .jobs { gap: 14pt; }
   .job, .skills dl div { grid-template-columns: 120pt minmax(0, 1fr); gap: 2pt 20pt; }
   .meta { padding-top: 3pt; font-size: 9pt; }
