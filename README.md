@@ -78,7 +78,7 @@ npx github:eponae/cv --text   # Markdown, for an agent or a terminal
 
 ## Technical choices
 
-- **Plain Node.js, no dependencies.** A one-page CV doesn't need a framework. `src/site.mjs` renders the HTML from template strings, `scripts/build.mjs` writes it to `dist/`, and `bin/cv.mjs` serves it locally. With nothing to install, `npx github:eponae/cv` starts at once and there is no dependency to keep up to date. Astro was the original plan and remains an option if the site grows a blog or project pages.
+- **Plain Node.js, no dependencies.** A one-page CV doesn't need a framework. `src/site.mjs` renders the HTML from template strings, `scripts/build.mjs` writes it to `dist/`, and `bin/cv.mjs` serves it locally. With nothing to install, `npx github:eponae/cv` starts at once and there is no dependency to keep up to date.
 - **Content as JSON, separate from the design.** `content/cv.fr.json` and `content/cv.en.json` hold the text; editing it never touches the markup. A test checks that both languages have the same structure, so a missing translation fails CI.
 - **Bilingual static pages.** French at `/`, English at `/en/`, with `hreflang` links between them. Each page also exists as Markdown (`cv.fr.md`, `cv.en.md`), and `--text` and `--json` give agents a readable version.
 - **Light and dark modes in CSS.** Colours use `light-dark()` and follow the visitor's system setting. A small script (`src/assets/client.js`) adds a toggle, remembers the choice and loads before rendering to avoid a flash of the wrong theme.
