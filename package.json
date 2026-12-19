@@ -1,7 +1,7 @@
 {
   "name": "cv-alice-rimassa",
   "version": "0.1.0",
-  "description": "CV d'Alice Rimassa : site statique, commande locale et version lisible par un agent.",
+  "description": "Alice Rimassa's CV: static site, local command and agent-readable version.",
   "private": true,
   "type": "module",
   "bin": { "cv-alice-rimassa": "bin/cv.mjs" },

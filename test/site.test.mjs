@@ -8,16 +8,16 @@ import { escape, files, load } from '../src/site.mjs';
 const bin = fileURLToPath(new URL('../bin/cv.mjs', import.meta.url));
 const { site, cv } = load();
 
-// Même structure dans les deux langues : aucune traduction oubliée.
+// Same structure in both languages: no missing translation.
 const shape = (v) => (Array.isArray(v) ? v.map(shape)
   : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, shape(x)]))
   : typeof v);
 
-test('le français et l’anglais ont la même structure', () => {
+test('French and English have the same structure', () => {
   assert.deepEqual(shape(cv.fr), shape(cv.en));
 });
 
-test('chaque page contient toutes les expériences', () => {
+test('each page contains every experience', () => {
   const out = files();
   for (const [path, data] of [['index.html', cv.fr], ['en/index.html', cv.en]]) {
     for (const job of data.experience) {
@@ -28,18 +28,18 @@ test('chaque page contient toutes les expériences', () => {
   }
 });
 
-test('un brouillon n’est pas indexé', () => {
+test('a draft is not indexed', () => {
   assert.equal(files().get('index.html').includes('noindex'), site.draft);
 });
 
-test('--text et --json affichent le CV', () => {
+test('--text and --json print the CV', () => {
   const text = spawnSync(process.execPath, [bin, '--text', '--en'], { encoding: 'utf8' });
   assert.match(text.stdout, /^# Alice Rimassa/);
   const data = JSON.parse(spawnSync(process.execPath, [bin, '--json'], { encoding: 'utf8' }).stdout);
   assert.equal(data.lang, 'fr');
 });
 
-test('le serveur local répond', async () => {
+test('the local server responds', async () => {
   const child = spawn(process.execPath, [bin, '--no-open']);
   try {
     const [chunk] = await once(child.stdout, 'data');

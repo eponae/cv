@@ -1,41 +1,41 @@
-# CV d'Alice Rimassa
+# Alice Rimassa's CV
 
-Site statique bilingue, en clair et en sombre, sans aucune dépendance.
+A bilingual (French and English) static site, with light and dark modes and no dependencies.
 
-## Démarrer
-
-```sh
-npm run dev      # ouvre le CV en local
-npm test         # vérifie les deux langues et la commande
-npm run build    # écrit le site dans dist/
-```
-
-Node.js 20 ou plus récent suffit, il n'y a rien à installer.
-
-## Modifier le texte
-
-Le contenu est dans `content/cv.fr.json` et `content/cv.en.json`, les liens et l'e-mail dans `content/site.json`.
-Dans un résumé, `**texte**` surligne le passage.
-
-## Lancer le CV en une commande
-
-Une fois le dépôt public :
+## Getting started
 
 ```sh
-npx github:eponae/cv          # français
-npx github:eponae/cv --en     # anglais
-npx github:eponae/cv --text   # Markdown, pour un agent ou un terminal
+npm run dev      # opens the CV locally
+npm test         # checks both languages and the command
+npm run build    # writes the site to dist/
 ```
 
-## Mettre en ligne
+Node.js 20 or later is all you need: there is nothing to install.
 
-Le dossier `dist/` convient à n'importe quel hébergeur de fichiers statiques. `wrangler.jsonc` est prêt pour Cloudflare Workers : commande de build `npm run build`, commande de déploiement `npx wrangler deploy`.
+## Editing the content
 
-Avant la mise en ligne publique, dans `content/site.json` :
+The CV lives in `content/cv.fr.json` and `content/cv.en.json`; links and the email address are in `content/site.json`.
+In a summary, `**text**` highlights the passage.
 
-- renseigner `url` avec l'adresse du site
-- passer `draft` à `false`, sinon les moteurs de recherche ignorent le site
+## Running the CV with one command
 
-## Police
+Once the repository is public:
 
-Literata, sous licence SIL Open Font License 1.1 (`src/assets/OFL.txt`).
+```sh
+npx github:eponae/cv          # French
+npx github:eponae/cv --en     # English
+npx github:eponae/cv --text   # Markdown, for an agent or a terminal
+```
+
+## Deploying
+
+The `dist/` folder works with any static file host. `wrangler.jsonc` is ready for Cloudflare Workers: build command `npm run build`, deploy command `npx wrangler deploy`.
+
+Before going public, in `content/site.json`:
+
+- set `url` to the site's address
+- set `draft` to `false`, otherwise search engines ignore the site
+
+## Font
+
+Literata, under the SIL Open Font License 1.1 (`src/assets/OFL.txt`).

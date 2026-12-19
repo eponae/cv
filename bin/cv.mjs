@@ -10,11 +10,11 @@ const lang = args.has('--en') ? 'en' : 'fr';
 
 const help = `Alice Rimassa, CV
 
-  cv-alice-rimassa            ouvre le CV dans le navigateur / opens the CV in the browser
-    --en                      version anglaise / English version
-    --text                    affiche le CV en Markdown / prints the CV as Markdown
-    --json                    affiche les données / prints the data
-    --no-open                 n'ouvre pas le navigateur / does not open the browser
+  cv-alice-rimassa            opens the CV in the browser
+    --en                      English version
+    --text                    prints the CV as Markdown
+    --json                    prints the data as JSON
+    --no-open                 does not open the browser
 `;
 
 const TYPES = { html: 'text/html', css: 'text/css', js: 'text/javascript', svg: 'image/svg+xml', md: 'text/markdown', txt: 'text/plain' };
@@ -32,22 +32,22 @@ function serve() {
     const type = TYPES[path.split('.').pop()];
     res.writeHead(200, { 'content-type': type ? `${type}; charset=utf-8` : 'font/woff2' }).end(body);
   });
-  // Uniquement accessible depuis cet ordinateur.
+  // Reachable from this computer only.
   server.listen(0, '127.0.0.1', () => {
     const url = `http://127.0.0.1:${server.address().port}/${lang === 'en' ? 'en/' : ''}`;
-    console.log(`CV : ${url}\nCtrl+C pour arrêter / to stop`);
+    console.log(`CV: ${url}\nPress Ctrl+C to stop`);
     if (!args.has('--no-open')) open(url);
   });
 }
 
 function open(url) {
   const [command, ...rest] = { darwin: ['open'], win32: ['cmd', '/c', 'start', ''] }[process.platform] ?? ['xdg-open'];
-  // Sans navigateur, l'adresse affichée suffit.
+  // Without a browser, the printed address is enough.
   spawn(command, [...rest, url], { stdio: 'ignore', detached: true }).on('error', () => {}).unref();
 }
 
 if (unknown.length) {
-  console.error(`Option inconnue / unknown option: ${unknown.join(' ')}\n\n${help}`);
+  console.error(`Unknown option: ${unknown.join(' ')}\n\n${help}`);
   process.exitCode = 1;
 } else if (args.has('--help')) {
   console.log(help);

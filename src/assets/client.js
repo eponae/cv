@@ -1,10 +1,10 @@
-// Chargé avant l'affichage, pour éviter un flash du mauvais thème.
+// Loaded before rendering, to avoid a flash of the wrong theme.
 (() => {
   const root = document.documentElement;
   const system = matchMedia('(prefers-color-scheme: dark)');
   const store = {
     get() { try { return localStorage.getItem('theme'); } catch { return null; } },
-    set(value) { try { localStorage.setItem('theme', value); } catch { /* stockage bloqué */ } },
+    set(value) { try { localStorage.setItem('theme', value); } catch { /* storage blocked */ } },
   };
   const saved = store.get();
   if (saved === 'dark' || saved === 'light') root.dataset.theme = saved;
@@ -23,7 +23,7 @@
     system.addEventListener('change', label);
   });
 
-  // À l'impression, toutes les sous-sections sont dépliées.
+  // When printing, every sub-section is expanded.
   let closed = [];
   addEventListener('beforeprint', () => {
     closed = [...document.querySelectorAll('details:not([open])')];

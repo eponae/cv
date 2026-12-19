@@ -11,4 +11,4 @@ for (const [path, body] of output) {
   mkdirSync(dirname(target), { recursive: true });
   writeFileSync(target, body);
 }
-console.log(`${output.size} fichiers écrits dans dist/`);
+console.log(`${output.size} files written to dist/`);

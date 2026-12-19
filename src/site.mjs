@@ -9,7 +9,7 @@ export const LANGS = ['fr', 'en'];
 export const escape = (text) =>
   String(text).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 
-// **texte** devient un passage surligné.
+// **text** becomes a highlighted passage.
 const rich = (text) => escape(text).replace(/\*\*(.+?)\*\*/g, '<mark>$1</mark>');
 
 export function load() {
@@ -118,7 +118,7 @@ export function markdown(cv, site) {
   ].join('\n\n')}\n`;
 }
 
-// Toutes les pages et tous les fichiers du site, par chemin.
+// Every page and file of the site, by path.
 export function files() {
   const { site, cv } = load();
   const asset = (name) => read(`src/assets/${name}`);
