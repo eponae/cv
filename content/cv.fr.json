@@ -11,7 +11,7 @@
       "dates": "2021 à 2027",
       "place": "Paris, en télétravail",
       "url": "https://medium.com",
-      "summary": "Dans cette entreprise américaine, au sein d’**une équipe internationale répartie sur plusieurs fuseaux horaires**, j’ai travaillé sur des systèmes utilisés par les lecteurs, les auteurs et les abonnés. J’ai été tech lead sur certains projets, dont le bouton « suivre et s’abonner » et le volet web du consentement RGPD et CCPA.",
+      "summary": "Dans cette entreprise américaine, au sein d’**une équipe internationale répartie sur plusieurs fuseaux horaires**, j’ai travaillé sur des systèmes utilisés par les lecteurs, les auteurs et les abonnés. J’ai été tech lead sur certains projets, comme le bouton « suivre et s’abonner » et le consentement RGPD et CCPA, où j’ai coordonné toutes les équipes et développé seule la partie web.",
       "topics": [
         {
           "title": "Bouton « suivre et s’abonner », 2025",
@@ -25,8 +25,10 @@
         },
         {
           "title": "Consentement RGPD et CCPA, 2026",
-          "summary": "Pilotage du volet web, avec le juridique, le design et le mobile",
+          "summary": "Pilotage du projet et développement web",
           "points": [
+            "Coordination de toutes les équipes : juridique, design et mobile.",
+            "Seule à développer la partie web.",
             "Blocage des traceurs tiers selon le choix de chaque visiteur.",
             "Paramétrage de l’outil prestataire et prise en charge des domaines personnalisés.",
             "Tests Playwright et déploiement progressif."

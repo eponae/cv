@@ -11,7 +11,7 @@
       "dates": "2021 to 2027",
       "place": "Paris, remote",
       "url": "https://medium.com",
-      "summary": "At this US company, as part of **an international team working across time zones**, I worked on systems used by readers, writers and members. I was tech lead on a few projects, including the Follow to subscribe button and the web side of GDPR and CCPA consent.",
+      "summary": "At this US company, as part of **an international team working across time zones**, I worked on systems used by readers, writers and members. I was tech lead on a few projects, including the Follow to subscribe button and GDPR and CCPA consent, where I coordinated all the teams and built the web side on my own.",
       "topics": [
         {
           "title": "Follow to subscribe button, 2025",
@@ -25,8 +25,10 @@
         },
         {
           "title": "GDPR and CCPA consent, 2026",
-          "summary": "Led the web side, with Legal, Design and mobile",
+          "summary": "Led the project and built the web side",
           "points": [
+            "Coordinated all the teams: Legal, Design and mobile.",
+            "Sole developer on the web side.",
             "Third-party trackers blocked according to each visitor’s choice.",
             "Vendor tool configuration and custom domain support.",
             "Playwright tests and a staged rollout."
