@@ -127,10 +127,10 @@
       "topics": [
         {
           "title": "Les stages",
-          "summary": "Médiamétrie et Nagra Media",
+          "summary": "Médiamétrie et Nagra Media UK",
           "points": [
             "Médiamétrie, 2014 : logiciel de mesure d’audience en temps réel, en C++.",
-            "Nagra Media, 2013, au pays de Galles : tests utilisateurs et tests unitaires en JavaScript pour la télévision."
+            "Nagra Media UK, 2013, au pays de Galles : tests utilisateurs et tests unitaires en JavaScript pour la télévision."
           ]
         }
       ]

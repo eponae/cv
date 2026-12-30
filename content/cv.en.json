@@ -127,10 +127,10 @@
       "topics": [
         {
           "title": "The internships",
-          "summary": "Médiamétrie and Nagra Media",
+          "summary": "Médiamétrie and Nagra Media UK",
           "points": [
             "Médiamétrie, 2014: real-time audience measurement software, in C++.",
-            "Nagra Media, 2013, in Wales: user and unit tests in JavaScript for TV interfaces."
+            "Nagra Media UK, 2013, in Wales: user and unit tests in JavaScript for TV interfaces."
           ]
         }
       ]
