@@ -19,7 +19,7 @@
           "points": [
             "One component replaces the legacy follow and subscribe buttons across the web app.",
             "Rolled out gradually through experiments, in step with iOS and Android.",
-            "After launch, a complex refactoring of the legacy code to remove the old buttons."
+            "Refactored and removed legacy code to retire the old buttons."
           ],
           "open": true
         },

@@ -19,7 +19,7 @@
           "points": [
             "Un seul composant remplace les anciens boutons « suivre » et « s’abonner » sur le web.",
             "Déploiement progressif par expérimentations, en coordination avec iOS et Android.",
-            "Après le lancement, refactoring complexe du code legacy pour retirer les anciens boutons."
+            "Refactoring et suppression du code legacy pour retirer les anciens boutons."
           ],
           "open": true
         },
